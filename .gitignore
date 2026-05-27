@@ -1,0 +1,33 @@
+# 训练结果 & 模型
+/results
+*.pth
+
+# Windows Zone.Identifier (ADS 元数据)
+*:Zone.Identifier
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorBoard
+events.out.tfevents.*
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# 操作系统
+.DS_Store
+Thumbs.db

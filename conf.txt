@@ -1,0 +1,119 @@
+MADDPG_simple_mode2head_sincos_1
+max_steps = 100
+    # 最大episode长度
+[map]
+    # 地图相关参数
+width = 100
+    # 地图宽度
+height = 50
+    # 地图高度
+
+[team]
+    # 队伍相关设置
+n_red_soldier = 0
+    # 红方坦克数量
+n_red_tank = 3
+    # 红方坦克数量
+n_blue_soldier = 0
+    # 蓝方坦克数量
+n_blue_tank = 3
+    # 蓝方坦克数量
+    
+[tank]
+    # 坦克相关设置
+hp = 10
+    # 生命值
+fuel = 80
+    # 燃油量
+speed = 10
+    # 移速
+bullet_num  = 15
+    # 弹药量
+shoot_distance = 20
+    # 射击距离
+visibility_range = 25
+    # 可见范围
+
+[missile]
+    # 导弹相关设置
+damage_radius = 5
+    # 毁伤范围
+damage = 3
+    # 最大伤害值
+
+[soldier]
+    #士兵相关设置
+hp = 3
+    # 生命值
+speed = 3 
+    # 速度 
+bullet_num = 10
+    # 弹药量
+shoot_distance = 10
+    # 射击距离
+visibility_range = 15
+    # 可见范围
+
+
+[bullet]
+    # 子弹相关设置
+damage = 1
+    # 最大伤害值
+
+
+****************************************************************************************************
+6v6第一次
+max_steps = 140
+    # 最大episode长度
+
+[map]
+    # 地图相关参数
+width = 180
+    # 地图宽度
+height = 100
+    # 地图高度
+
+[team]
+    # 队伍相关设置
+n_red_soldier = 0
+    # 红方士兵数量
+n_red_tank = 6
+    # 红方坦克数量
+n_blue_soldier = 0
+    # 蓝方士兵数量
+n_blue_tank = 6
+    # 蓝方坦克数量
+    
+[tank]
+    # 坦克相关设置
+hp = 10
+    # 生命值
+fuel = 120
+    # 燃油量
+speed = 10
+    # 移速
+bullet_num = 20
+    # 弹药量
+shoot_distance = 20
+    # 射击距离
+visibility_range = 30
+    # 可见范围
+
+[missile]
+    # 导弹相关设置
+damage_radius = 4
+    # 毁伤范围
+damage = 3
+    # 最大伤害值
+
+[soldier]
+    # 士兵相关设置（本配置不使用）
+hp = 3
+speed = 3
+bullet_num = 10
+shoot_distance = 10
+visibility_range = 15
+
+[bullet]
+    # 子弹相关设置
+damage = 1
